@@ -1,3 +1,3 @@
 Welcome to the intelligrowth wiki!
 
-[Another page](/another-page)
+[Another page](https://github.com/sujay1844/intelligrowth/wiki/Another-page)
